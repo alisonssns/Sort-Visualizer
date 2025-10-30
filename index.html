@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenhação</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <section class="bars">
+    </section>
+    <div class="buttons">
+        <button onclick="bubble()">Bubble Sort</button>
+        <button onclick="selection()">Selection Sort</button>
+        <button onclick="insertion()">Insertion Sort</button>
+        <button onclick="merge()">Merge Sort</button>
+        <button class="speed" onclick="resetar()">Resetar</button>
+        <label>
+            <input type="range" oninput="alteraVelocidade(this.value)" min="1" max="25" value="1" id="rangeVelocidade">
+            <b id="valorVelocidade">1x</b>
+        </label>
+
+    </div>
+</body>
+<script src="./scripts/script.js"></script>
+<script src="./scripts/utilitarios.js"></script>
+<script src="./scripts/algoritmos.js"></script>
+
+</html>
